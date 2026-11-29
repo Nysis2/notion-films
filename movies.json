@@ -1,5 +1,29 @@
 [
     {
+        "title": "Reeves",
+        "rating": 0,
+        "genre": "Romance / Western / Aventure",
+        "poster": "https://image.tmdb.org/t/p/w500/9vnE0HZ29cckTrx4Narcp1sZmk8.jpg",
+        "trailer": null,
+        "release_date": "2026-12-01",
+        "overview": "Après la mort de leur père, les frères Reeves, accablés par les dettes du ranch familial, décident de tenter leur chance à la ville. Guidés par le plan rocambolesque de l’aîné, Cole, ils s’embarquent dans une aventure qui promet plus de surprises que prévu, surtout lorsque Charlie, le cadet rêveur, croise la route de Louise, une fille de saloon en quête de liberté.",
+        "tagline": "",
+        "runtime": 45,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/plS0kdFr9DTVXfyVzr4gyAl8twp.jpg"
+    },
+    {
+        "title": "Ghost Soldier",
+        "rating": 8.7,
+        "genre": "Action / Thriller",
+        "poster": "https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg",
+        "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc",
+        "release_date": "2026-11-04",
+        "overview": "Fitzgerald, un homme solitaire au passé mystérieux qui mène une vie tranquille dans sa ville natale. Lorsqu'une puissante multinationale étrangère tente de s'emparer des terres de sa communauté pour toucher le gros lot, Fitz révèle qu'il est un ex-soldat des forces spéciales et concepteur d'armes, devenant une armée à lui seul que ses ennemis ne peuvent vaincre.",
+        "tagline": "",
+        "runtime": 90,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ggqvhSdAASrseKuMlzk51sbvbE8.jpg"
+    },
+    {
         "title": "The Influencer",
         "rating": 0,
         "genre": "Comédie",
@@ -169,7 +193,7 @@
     },
     {
         "title": "Mon beau-père, ma belle-fille et moi",
-        "rating": 7.271,
+        "rating": 6.9,
         "genre": "Comédie / Romance",
         "poster": "https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
         "trailer": "https://www.youtube.com/watch?v=9CKu3WoMYCg",
@@ -181,7 +205,7 @@
     },
     {
         "title": "You Can See Everything",
-        "rating": 8.548,
+        "rating": 8.533,
         "genre": "Documentaire",
         "poster": "https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
         "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
@@ -481,7 +505,7 @@
     },
     {
         "title": "Demain, je tombe amoureux",
-        "rating": 6.5,
+        "rating": 6.75,
         "genre": "Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/pAXDKVr5qErSlyv9WB3lJ8cdPip.jpg",
         "trailer": null,
@@ -529,7 +553,7 @@
     },
     {
         "title": "Paper Tiger",
-        "rating": 7.727,
+        "rating": 7.517,
         "genre": "Crime / Drame / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
         "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
@@ -541,7 +565,7 @@
     },
     {
         "title": "Le Sabre des gardiens",
-        "rating": 8.219,
+        "rating": 8.21,
         "genre": "Action / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/ki0ilBYgbOZKUuE1NN53FYWK9zQ.jpg",
         "trailer": "https://www.youtube.com/watch?v=7jkL4-uYriY",
@@ -553,7 +577,7 @@
     },
     {
         "title": "Billie, à la croisée des mondes",
-        "rating": 5.903,
+        "rating": 6.261,
         "genre": "Aventure / Animation / Famille / Fantastique / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/oifSgkd0jb7ycHUld3IKRVCvmyZ.jpg",
         "trailer": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
@@ -673,7 +697,7 @@
     },
     {
         "title": "Un bon petit soldat",
-        "rating": 7.75,
+        "rating": 8.2,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/8PbPm4pnl6uepMQHaJLQYP1d8tj.jpg",
         "trailer": "https://www.youtube.com/watch?v=hOFq7J4fmhY",
@@ -745,7 +769,7 @@
     },
     {
         "title": "Scene",
-        "rating": 8.063,
+        "rating": 8.1,
         "genre": "Comédie / Crime / Action",
         "poster": "https://image.tmdb.org/t/p/w500/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
         "trailer": null,
@@ -973,7 +997,7 @@
     },
     {
         "title": "Jupiter",
-        "rating": 6.729,
+        "rating": 6.7,
         "genre": "Drame / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/8ct7Pvh7Pw4jd8yvmEV282evmQ7.jpg",
         "trailer": null,
@@ -997,7 +1021,7 @@
     },
     {
         "title": "Hunger Games : Lever de soleil sur la moisson",
-        "rating": 7.765,
+        "rating": 7.724,
         "genre": "Science-fiction / Action / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg",
         "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
@@ -1045,7 +1069,7 @@
     },
     {
         "title": "Gabin",
-        "rating": 7.2,
+        "rating": 7,
         "genre": "Documentaire",
         "poster": "https://image.tmdb.org/t/p/w500/cVEnzhnfFvfwAeqF7hHAj6hPG7t.jpg",
         "trailer": "https://www.youtube.com/watch?v=_4XmhCbavrs",
@@ -1093,7 +1117,7 @@
     },
     {
         "title": "Les Braves (Coward)",
-        "rating": 7.4,
+        "rating": 7.481,
         "genre": "Drame / Romance / Guerre",
         "poster": "https://image.tmdb.org/t/p/w500/qy5ytiCeyR9uW5HsLDOFaOQ8yEr.jpg",
         "trailer": "https://www.youtube.com/watch?v=T1SAZTIZnrQ",
@@ -1201,7 +1225,7 @@
     },
     {
         "title": "15/18",
-        "rating": 6.25,
+        "rating": 6.357,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/nlqZ62tEobENzeLxNUXANgz8XJa.jpg",
         "trailer": null,
@@ -1297,7 +1321,7 @@
     },
     {
         "title": "Il faut brûler maman",
-        "rating": 5.467,
+        "rating": 5.394,
         "genre": "Comédie / Drame",
         "poster": "https://image.tmdb.org/t/p/w500/3KDbl3m07R9hsFgM04JetRSJWeR.jpg",
         "trailer": null,
@@ -1333,7 +1357,7 @@
     },
     {
         "title": "Comment braquer une banque",
-        "rating": 6.55,
+        "rating": 6.6,
         "genre": "Action / Crime / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/uvTMQzEU3b4GJLVv2HD318rb1sB.jpg",
         "trailer": "https://www.youtube.com/watch?v=MVvWKh336m4",
@@ -1345,7 +1369,7 @@
     },
     {
         "title": "Infirmary",
-        "rating": 5.1,
+        "rating": 5.078,
         "genre": "Horreur",
         "poster": "https://image.tmdb.org/t/p/w500/n9MospSE1BoXx2gNJdR6gnWbEzd.jpg",
         "trailer": "https://www.youtube.com/watch?v=gN1LMAwyvGY",
@@ -1357,7 +1381,7 @@
     },
     {
         "title": "Scrooge",
-        "rating": 7.551,
+        "rating": 7.533,
         "genre": "Fantastique / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/9RCnWkVOevfAVuSkYkQOg1k8QvO.jpg",
         "trailer": "https://www.youtube.com/watch?v=D-n-lqKVr78",
@@ -1369,7 +1393,7 @@
     },
     {
         "title": "Ramayana : L'avènement d'une légende",
-        "rating": 7.4,
+        "rating": 7.437,
         "genre": "Fantastique / Action / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/iCz9Wf8KCU8BXQ9Pws0pHctguiZ.jpg",
         "trailer": "https://www.youtube.com/watch?v=AYkPRN874m8",
@@ -1633,7 +1657,7 @@
     },
     {
         "title": "Club Kid",
-        "rating": 7.938,
+        "rating": 8,
         "genre": "Comédie / Drame",
         "poster": "https://image.tmdb.org/t/p/w500/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
         "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw",
@@ -1645,7 +1669,7 @@
     },
     {
         "title": "Wild Horse Nine",
-        "rating": 7.932,
+        "rating": 7.928,
         "genre": "Comédie / Crime / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
         "trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
@@ -1657,7 +1681,7 @@
     },
     {
         "title": "Godzilla Minus Zero",
-        "rating": 7.643,
+        "rating": 7.627,
         "genre": "Science-fiction / Horreur / Action",
         "poster": "https://image.tmdb.org/t/p/w500/zpcoFlZwyLnBt7bb5wmvGDCdg06.jpg",
         "trailer": "https://www.youtube.com/watch?v=Pu0pH5BuCPM",
@@ -1669,7 +1693,7 @@
     },
     {
         "title": "Ghost in the Cell",
-        "rating": 6.813,
+        "rating": 6.815,
         "genre": "Horreur / Comédie / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/gF6Ijrq5bixh4qemCuroRwXtbBc.jpg",
         "trailer": "https://www.youtube.com/watch?v=otL78_pk_A0",
@@ -1681,7 +1705,7 @@
     },
     {
         "title": "L'île des souvenirs",
-        "rating": 8.019,
+        "rating": 8.036,
         "genre": "Animation / Aventure / Fantastique / Comédie / Famille",
         "poster": "https://image.tmdb.org/t/p/w500/cmFiQHKjEmnbQIuMcKaW8Eu6swh.jpg",
         "trailer": "https://www.youtube.com/watch?v=PhgY8cOJiQA",
@@ -1861,7 +1885,7 @@
     },
     {
         "title": "Hope",
-        "rating": 6.9,
+        "rating": 6.902,
         "genre": "Science-fiction / Mystère / Action",
         "poster": "https://image.tmdb.org/t/p/w500/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg",
         "trailer": "https://www.youtube.com/watch?v=OFaJzL83y0Q",
@@ -1981,7 +2005,7 @@
     },
     {
         "title": "Wicker",
-        "rating": 7.605,
+        "rating": 7.528,
         "genre": "Romance / Fantastique / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg",
         "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
@@ -1993,7 +2017,7 @@
     },
     {
         "title": "The Good Boy",
-        "rating": 7.206,
+        "rating": 7.203,
         "genre": "Thriller / Drame / Mystère / Horreur",
         "poster": "https://image.tmdb.org/t/p/w500/e5qRxuVJNfgZHfFAxts0wK2Fubb.jpg",
         "trailer": "https://www.youtube.com/watch?v=qWkPjI-Brkc",
@@ -2005,7 +2029,7 @@
     },
     {
         "title": "Clayface",
-        "rating": 7.408,
+        "rating": 7.412,
         "genre": "Horreur / Thriller / Science-fiction",
         "poster": "https://image.tmdb.org/t/p/w500/5RzUMLAYw2xHsd98UKcMC9s0ZQ.jpg",
         "trailer": "https://www.youtube.com/watch?v=f7jlCqdtwdM",
@@ -2029,7 +2053,7 @@
     },
     {
         "title": "Karma",
-        "rating": 7.273,
+        "rating": 7.287,
         "genre": "Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/hwEZ6fOtXX9mIZHSZPoOJW7AvmP.jpg",
         "trailer": "https://www.youtube.com/watch?v=Zd6ylgh9qk4",
