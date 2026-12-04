@@ -109,7 +109,7 @@
     },
     {
         "title": "Everybody Digs Bill Evans",
-        "rating": 4,
+        "rating": 5.333,
         "genre": "Drame / Musique",
         "poster": "https://image.tmdb.org/t/p/w500/fGwz8f16pYPErspL0QpQYvOZMZj.jpg",
         "trailer": "https://www.youtube.com/watch?v=ieufCVBEWQI",
@@ -181,7 +181,7 @@
     },
     {
         "title": "Wildwood : La prophétie de la forêt",
-        "rating": 8.458,
+        "rating": 8.5,
         "genre": "Animation / Aventure / Fantastique",
         "poster": "https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg",
         "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII",
@@ -361,7 +361,7 @@
     },
     {
         "title": "Ghost Soldier",
-        "rating": 8.6,
+        "rating": 8.456,
         "genre": "Action / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg",
         "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc",
@@ -469,7 +469,7 @@
     },
     {
         "title": "Du fioul dans les artères",
-        "rating": 0,
+        "rating": 5.5,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/f2MApfmXnpDnWhLEA0k6bZo8kOl.jpg",
         "trailer": null,
@@ -481,7 +481,7 @@
     },
     {
         "title": "Behemoth!",
-        "rating": 6.375,
+        "rating": 6.4,
         "genre": "Musique / Drame",
         "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
         "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E",
@@ -493,7 +493,7 @@
     },
     {
         "title": "Violent Night 2",
-        "rating": 6.6,
+        "rating": 6.8,
         "genre": "Action / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/ePEcLaU1Rqt3CTCOVhOBDyk9x4i.jpg",
         "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
@@ -505,7 +505,7 @@
     },
     {
         "title": "Fatherland",
-        "rating": 7.14,
+        "rating": 7.2,
         "genre": "Drame / Histoire",
         "poster": "https://image.tmdb.org/t/p/w500/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg",
         "trailer": "https://www.youtube.com/watch?v=52zHLYf25M0",
@@ -517,7 +517,7 @@
     },
     {
         "title": "Mon beau-père, ma belle-fille et moi",
-        "rating": 7.201,
+        "rating": 7.183,
         "genre": "Comédie / Romance",
         "poster": "https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
         "trailer": "https://www.youtube.com/watch?v=9CKu3WoMYCg",
@@ -529,7 +529,7 @@
     },
     {
         "title": "You Can See Everything",
-        "rating": 8.424,
+        "rating": 8.405,
         "genre": "Documentaire",
         "poster": "https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
         "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
@@ -805,7 +805,7 @@
     },
     {
         "title": "Demain, je tombe amoureux",
-        "rating": 6.167,
+        "rating": 6.2,
         "genre": "Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/pAXDKVr5qErSlyv9WB3lJ8cdPip.jpg",
         "trailer": null,
@@ -853,7 +853,7 @@
     },
     {
         "title": "Paper Tiger",
-        "rating": 7.1,
+        "rating": 7,
         "genre": "Crime / Drame / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
         "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
@@ -1285,7 +1285,7 @@
     },
     {
         "title": "Jupiter",
-        "rating": 6.8,
+        "rating": 6.917,
         "genre": "Drame / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/8ct7Pvh7Pw4jd8yvmEV282evmQ7.jpg",
         "trailer": null,
@@ -1297,7 +1297,7 @@
     },
     {
         "title": "Hunger Games : Lever de soleil sur la moisson",
-        "rating": 7.651,
+        "rating": 7.7,
         "genre": "Science-fiction / Action / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg",
         "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
@@ -1489,7 +1489,7 @@
     },
     {
         "title": "15/18",
-        "rating": 6.333,
+        "rating": 6.3,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/nlqZ62tEobENzeLxNUXANgz8XJa.jpg",
         "trailer": null,
@@ -1657,7 +1657,7 @@
     },
     {
         "title": "Ramayana : L'avènement d'une légende",
-        "rating": 7.444,
+        "rating": 7.4,
         "genre": "Fantastique / Action / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/iCz9Wf8KCU8BXQ9Pws0pHctguiZ.jpg",
         "trailer": "https://www.youtube.com/watch?v=AYkPRN874m8",
@@ -1873,7 +1873,7 @@
     },
     {
         "title": "Always Yours, Never Mine",
-        "rating": 5,
+        "rating": 3.5,
         "genre": "Romance / Drame",
         "poster": "https://image.tmdb.org/t/p/w500/sDAbgrVhhdQxkPQwtBWpGhVtJ5b.jpg",
         "trailer": "https://www.youtube.com/watch?v=mI2_DVu08dI",
@@ -1885,7 +1885,7 @@
     },
     {
         "title": "Club Kid",
-        "rating": 8,
+        "rating": 7.94,
         "genre": "Comédie / Drame",
         "poster": "https://image.tmdb.org/t/p/w500/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
         "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw",
@@ -1897,7 +1897,7 @@
     },
     {
         "title": "Wild Horse Nine",
-        "rating": 7.898,
+        "rating": 7.904,
         "genre": "Comédie / Crime / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
         "trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
@@ -1909,10 +1909,10 @@
     },
     {
         "title": "Godzilla Minus Zero",
-        "rating": 7.6,
+        "rating": 7.632,
         "genre": "Science-fiction / Horreur / Action",
         "poster": "https://image.tmdb.org/t/p/w500/zpcoFlZwyLnBt7bb5wmvGDCdg06.jpg",
-        "trailer": "https://www.youtube.com/watch?v=Pu0pH5BuCPM",
+        "trailer": "https://www.youtube.com/watch?v=XbWoyfA44qA",
         "release_date": "2026-11-04",
         "overview": "Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réapparaît des années plus tard, un groupe de soldats et de vétérans doit s'unir pour vaincre le monstre avant qu'il ne puisse détruire le Japon.",
         "tagline": "",
@@ -1981,7 +1981,7 @@
     },
     {
         "title": "La Tentazione",
-        "rating": 6.8,
+        "rating": 6.804,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/pl4FUfIyXu6rWsLPkeEGKo1ZCMy.jpg",
         "trailer": null,
@@ -2029,7 +2029,7 @@
     },
     {
         "title": "Hope",
-        "rating": 6.913,
+        "rating": 6.916,
         "genre": "Science-fiction / Mystère / Action",
         "poster": "https://image.tmdb.org/t/p/w500/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg",
         "trailer": "https://www.youtube.com/watch?v=OFaJzL83y0Q",
