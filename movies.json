@@ -1,5 +1,29 @@
 [
     {
+        "title": "Le Merveilleux Hiver de Tom le chat",
+        "rating": 8.5,
+        "genre": "Famille / Animation / Aventure",
+        "poster": "https://image.tmdb.org/t/p/w500/l980A4ccRAVaSqshTMfdqI8dsj3.jpg",
+        "trailer": null,
+        "release_date": "2026-11-11",
+        "overview": "Les enfants, vous vous souvenez de Tom, le petit chat roux, toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hiver, ils vont découvrir la neige pour la première fois ! Mais les deux compères vont aussi faire la connaissance de leur nouveau voisin : un énorme chien tout poilu, qui se lance très vite à leur poursuite… Que la course en luge commence !",
+        "tagline": "",
+        "runtime": 62,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/wZNyI7Ok1Kc1MWeLpVwnXGUX7kd.jpg"
+    },
+    {
+        "title": "ஜான் டோ",
+        "rating": 8.5,
+        "genre": "Action / Mystère / Thriller",
+        "poster": "https://image.tmdb.org/t/p/w500/nt7ErINVZAJ3PIprfSYJJshaFJc.jpg",
+        "trailer": null,
+        "release_date": "2026-11-18",
+        "overview": "Un policier enquête sur la disparition d’un jeune garçon et cherche à établir l’identité d’un enfant retrouvé mort. Au fil de ses investigations, une autre affaire de disparition se dessine et révèle un inquiétant schéma : plusieurs enfants semblent avoir disparu dans la région. Entre secrets, fausses pistes et zones d’ombre, l’enquête plonge le policier dans une affaire criminelle aussi troublante que dangereuse.",
+        "tagline": "",
+        "runtime": 149,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/phqVN0jRiLT8PqYc7TUqQ6HrGBx.jpg"
+    },
+    {
         "title": "Golden Retriever",
         "rating": 10,
         "genre": "Drame",
@@ -253,7 +277,7 @@
     },
     {
         "title": "Club Kid",
-        "rating": 7.861,
+        "rating": 7.9,
         "genre": "Comédie / Drame",
         "poster": "https://image.tmdb.org/t/p/w500/lfznSwfaXWLxW5TR09IoNV9OwhM.jpg",
         "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw",
@@ -301,7 +325,7 @@
     },
     {
         "title": "La bola negra",
-        "rating": 7.8,
+        "rating": 7.793,
         "genre": "Drame / Guerre",
         "poster": "https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg",
         "trailer": "https://www.youtube.com/watch?v=lBVxKt0gKDY",
@@ -313,7 +337,7 @@
     },
     {
         "title": "Dune : Troisième partie",
-        "rating": 5.231,
+        "rating": 5.1,
         "genre": "Science-fiction / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
         "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
@@ -325,7 +349,7 @@
     },
     {
         "title": "Avengers : Doomsday",
-        "rating": 0,
+        "rating": 7.684,
         "genre": "Science-fiction / Action / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
         "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
@@ -397,7 +421,7 @@
     },
     {
         "title": "2 Aile Arasında",
-        "rating": 7.9,
+        "rating": 7.75,
         "genre": "Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
         "trailer": null,
@@ -444,18 +468,6 @@
         "backdrop": null
     },
     {
-        "title": "蚵豐村",
-        "rating": 6.5,
-        "genre": "Drame",
-        "poster": "https://image.tmdb.org/t/p/w500/yh8znoLbPYxJ2PNYQbibH9Oot6W.jpg",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "L'histoire d'un retour dans un foyer auquel on ne peut plus revenir. Dans le coin le plus reculé du sud de Taïwan, un village côtier en déclin se prépare pour un nouveau carnaval en l'honneur du dieu de la mer. Sheng, qui a quitté le village pour la capitale Taipei il y a des années, revient, surjouant sa réussite économique.",
-        "tagline": "",
-        "runtime": 91,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/7SteF38v7UYCamv7MzFE1TqeDQU.jpg"
-    },
-    {
         "title": "Reeves",
         "rating": 0,
         "genre": "Romance / Western / Aventure",
@@ -469,7 +481,7 @@
     },
     {
         "title": "Mariage au goût d'orange",
-        "rating": 8,
+        "rating": 7.25,
         "genre": "Drame / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
         "trailer": null,
@@ -529,7 +541,7 @@
     },
     {
         "title": "Changer l'Eau des Fleurs",
-        "rating": 6.5,
+        "rating": 6.595,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg",
         "trailer": "https://www.youtube.com/watch?v=ibCmP-OqBdQ",
@@ -565,7 +577,7 @@
     },
     {
         "title": "Le Chat Chapeauté",
-        "rating": 7.326,
+        "rating": 7.302,
         "genre": "Animation / Fantastique / Aventure / Famille / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg",
         "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
@@ -577,7 +589,7 @@
     },
     {
         "title": "Wildwood : La prophétie de la forêt",
-        "rating": 8.3,
+        "rating": 8.281,
         "genre": "Animation / Aventure / Fantastique",
         "poster": "https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg",
         "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII",
@@ -661,7 +673,7 @@
     },
     {
         "title": "Barça Zou",
-        "rating": 0,
+        "rating": 6,
         "genre": "Comédie / Drame",
         "poster": "https://image.tmdb.org/t/p/w500/rGGfwuAo2qBQINXbTfpNUmqQg74.jpg",
         "trailer": null,
@@ -733,7 +745,7 @@
     },
     {
         "title": "Ghost Soldier",
-        "rating": 8.5,
+        "rating": 8.538,
         "genre": "Action / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg",
         "trailer": "https://www.youtube.com/watch?v=UKaWzMf9Ybc",
@@ -841,7 +853,7 @@
     },
     {
         "title": "Du fioul dans les artères",
-        "rating": 7,
+        "rating": 6.95,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/f2MApfmXnpDnWhLEA0k6bZo8kOl.jpg",
         "trailer": null,
@@ -853,7 +865,7 @@
     },
     {
         "title": "Behemoth!",
-        "rating": 7.2,
+        "rating": 7.149,
         "genre": "Musique / Drame",
         "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
         "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E",
@@ -865,7 +877,7 @@
     },
     {
         "title": "Violent Night 2",
-        "rating": 6.603,
+        "rating": 6.706,
         "genre": "Action / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/ePEcLaU1Rqt3CTCOVhOBDyk9x4i.jpg",
         "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
@@ -877,7 +889,7 @@
     },
     {
         "title": "Fatherland",
-        "rating": 7.1,
+        "rating": 7.009,
         "genre": "Drame / Histoire",
         "poster": "https://image.tmdb.org/t/p/w500/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg",
         "trailer": "https://www.youtube.com/watch?v=52zHLYf25M0",
@@ -889,7 +901,7 @@
     },
     {
         "title": "Mon beau-père, ma belle-fille et moi",
-        "rating": 6.963,
+        "rating": 7.056,
         "genre": "Comédie / Romance",
         "poster": "https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
         "trailer": "https://www.youtube.com/watch?v=9CKu3WoMYCg",
@@ -901,7 +913,7 @@
     },
     {
         "title": "You Can See Everything",
-        "rating": 8.316,
+        "rating": 8.3,
         "genre": "Documentaire",
         "poster": "https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
         "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
@@ -1069,7 +1081,7 @@
     },
     {
         "title": "Astérix : Le Royaume de Nubie",
-        "rating": 5.875,
+        "rating": 5.882,
         "genre": "Animation / Aventure / Comédie / Famille / Fantastique",
         "poster": "https://image.tmdb.org/t/p/w500/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
         "trailer": "https://www.youtube.com/watch?v=JaRX_L9nlaQ",
@@ -1081,7 +1093,7 @@
     },
     {
         "title": "O.M: Operation Mole",
-        "rating": 7.857,
+        "rating": 7.625,
         "genre": "Crime / Action / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/i37Znz2HYiXCNGfQ8rsU15PUpZl.jpg",
         "trailer": null,
@@ -1153,7 +1165,7 @@
     },
     {
         "title": "Demain, je tombe amoureux",
-        "rating": 6.375,
+        "rating": 6.333,
         "genre": "Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/pAXDKVr5qErSlyv9WB3lJ8cdPip.jpg",
         "trailer": null,
@@ -1201,7 +1213,7 @@
     },
     {
         "title": "Paper Tiger",
-        "rating": 7.013,
+        "rating": 7,
         "genre": "Crime / Drame / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
         "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
@@ -1225,7 +1237,7 @@
     },
     {
         "title": "Billie, à la croisée des mondes",
-        "rating": 6.408,
+        "rating": 6.4,
         "genre": "Aventure / Animation / Famille / Fantastique / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/oifSgkd0jb7ycHUld3IKRVCvmyZ.jpg",
         "trailer": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
@@ -1246,18 +1258,6 @@
         "tagline": "",
         "runtime": 10,
         "backdrop": "https://image.tmdb.org/t/p/w1280/hxd2tyEYpxB4FMv1rR08rH8BzX8.jpg"
-    },
-    {
-        "title": "Le Noël d'Ernest et Célestine",
-        "rating": 5,
-        "genre": "Animation",
-        "poster": "https://image.tmdb.org/t/p/w500/7MkyPjYtscKP5oxPVZT6XjZJU99.jpg",
-        "trailer": null,
-        "release_date": "2026-11-25",
-        "overview": "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !",
-        "tagline": "",
-        "runtime": 71,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/d9fdoxoPKpHsdEZXDsUqRAHnRjI.jpg"
     },
     {
         "title": "BERGER",
@@ -1345,7 +1345,7 @@
     },
     {
         "title": "Un bon petit soldat",
-        "rating": 7.063,
+        "rating": 7.02,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/8PbPm4pnl6uepMQHaJLQYP1d8tj.jpg",
         "trailer": "https://www.youtube.com/watch?v=hOFq7J4fmhY",
@@ -1417,7 +1417,7 @@
     },
     {
         "title": "Scene",
-        "rating": 7.575,
+        "rating": 7.6,
         "genre": "Comédie / Crime / Action",
         "poster": "https://image.tmdb.org/t/p/w500/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
         "trailer": "https://www.youtube.com/watch?v=1Zydh3CSMYA",
@@ -1473,18 +1473,6 @@
         "overview": "Damien rentre chez lui après une absence pour découvrir que son voisin organise une soirée dans l’appartement d’en face. Incapable de dormir à cause du bruit, il s’apprête à vivre une nuit particulière, lourde de regrets…",
         "tagline": "",
         "runtime": 10,
-        "backdrop": null
-    },
-    {
-        "title": "John Doe",
-        "rating": 7,
-        "genre": "Action / Mystère / Thriller",
-        "poster": "https://image.tmdb.org/t/p/w500/nt7ErINVZAJ3PIprfSYJJshaFJc.jpg",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "Un policier enquête sur la disparition d’un jeune garçon et cherche à établir l’identité d’un enfant retrouvé mort. Au fil de ses investigations, une autre affaire de disparition se dessine et révèle un inquiétant schéma : plusieurs enfants semblent avoir disparu dans la région. Entre secrets, fausses pistes et zones d’ombre, l’enquête plonge le policier dans une affaire criminelle aussi troublante que dangereuse.",
-        "tagline": "",
-        "runtime": 149,
         "backdrop": null
     },
     {
@@ -1609,7 +1597,7 @@
     },
     {
         "title": "Hunger Games : Lever de soleil sur la moisson",
-        "rating": 7.632,
+        "rating": 7.6,
         "genre": "Science-fiction / Action / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg",
         "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
@@ -1825,7 +1813,7 @@
     },
     {
         "title": "Il faut brûler maman",
-        "rating": 5.543,
+        "rating": 5.5,
         "genre": "Comédie / Drame",
         "poster": "https://image.tmdb.org/t/p/w500/3KDbl3m07R9hsFgM04JetRSJWeR.jpg",
         "trailer": null,
@@ -1861,7 +1849,7 @@
     },
     {
         "title": "Comment braquer une banque",
-        "rating": 6.37,
+        "rating": 6.41,
         "genre": "Action / Crime / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/uvTMQzEU3b4GJLVv2HD318rb1sB.jpg",
         "trailer": "https://www.youtube.com/watch?v=MVvWKh336m4",
@@ -1885,7 +1873,7 @@
     },
     {
         "title": "Scrooge",
-        "rating": 7.485,
+        "rating": 7.477,
         "genre": "Fantastique / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/9RCnWkVOevfAVuSkYkQOg1k8QvO.jpg",
         "trailer": "https://www.youtube.com/watch?v=D-n-lqKVr78",
@@ -1897,7 +1885,7 @@
     },
     {
         "title": "Ramayana : L'avènement d'une légende",
-        "rating": 7.391,
+        "rating": 7.4,
         "genre": "Fantastique / Action / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/iCz9Wf8KCU8BXQ9Pws0pHctguiZ.jpg",
         "trailer": "https://www.youtube.com/watch?v=AYkPRN874m8",
@@ -2005,7 +1993,7 @@
     },
     {
         "title": "Wild Horse Nine",
-        "rating": 7.894,
+        "rating": 7.892,
         "genre": "Comédie / Crime / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
         "trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
@@ -2017,7 +2005,7 @@
     },
     {
         "title": "Godzilla Minus Zero",
-        "rating": 7.627,
+        "rating": 7.629,
         "genre": "Science-fiction / Horreur / Action",
         "poster": "https://image.tmdb.org/t/p/w500/zpcoFlZwyLnBt7bb5wmvGDCdg06.jpg",
         "trailer": "https://www.youtube.com/watch?v=XbWoyfA44qA",
@@ -2053,7 +2041,7 @@
     },
     {
         "title": "L’Affaire Marie-Claire",
-        "rating": 7.511,
+        "rating": 7.5,
         "genre": "Histoire / Drame",
         "poster": "https://image.tmdb.org/t/p/w500/kOyLOWiSytdRBbED4mj9ooC0Qgp.jpg",
         "trailer": "https://www.youtube.com/watch?v=CGAyM8h1xdI",
