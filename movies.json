@@ -1,15 +1,27 @@
 [
     {
-        "title": "Trompe L'oeil",
-        "rating": 10,
-        "genre": "Comédie / Aventure / Action",
-        "poster": "https://image.tmdb.org/t/p/w500/ssUC9fVczKMjSdIPyq7N1oXvq4p.jpg",
+        "title": "Rahõn",
+        "rating": 0,
+        "genre": "Drame / Histoire",
+        "poster": "https://image.tmdb.org/t/p/w500None",
         "trailer": null,
-        "release_date": "2026-12-17",
-        "overview": "Pour se rapprocher d’Éléna, Gab accepte de garder son petit frère Guy le temps d’un après-midi. Alors qu’il espère passer un moment tranquille pour faire bonne impression, Éléna lui donne une consigne très claire , ne surtout pas le laisser sortir.  Mais c’était sans compter sur Guy, qui a une idée bien précise en tête : aller chercher le dernier trompe-l’œil de la boulangerie du quartier. Gab se retrouve alors embarqué malgré lui dans une après-midi pleine de rencontres inattendues, de rivalités et de situations aussi absurdes qu’improbables.  Une chose est sûre, garder Guy ne sera pas de tout repos.",
-        "tagline": "Comment apprendre à cligner des yeux...",
-        "runtime": 9,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/brICZOQYEj0VS3eIO1ffY0atB4V.jpg"
+        "release_date": "2026-11-24",
+        "overview": "Norah, une jeune fille recueillie sur un navire pirate se voie être accusé de sorcellerie, du a une suite d’étranges événements. L’équipage l’associe à une légende marine et débattent de son sort.",
+        "tagline": "Maudite par les mers",
+        "runtime": 7,
+        "backdrop": null
+    },
+    {
+        "title": "A Beautiful World",
+        "rating": 0,
+        "genre": "Drame",
+        "poster": "https://image.tmdb.org/t/p/w500None",
+        "trailer": null,
+        "release_date": "2026-11-20",
+        "overview": "Un homme obsédé par la beauté tente de voler un visage.",
+        "tagline": "",
+        "runtime": 4,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/A0o5hc6nexuKVhmXIelduwZuin0.jpg"
     },
     {
         "title": "The Sleep of Reason",
@@ -229,7 +241,7 @@
     },
     {
         "title": "Fatherland",
-        "rating": 7.03,
+        "rating": 7,
         "genre": "Drame / Histoire",
         "poster": "https://image.tmdb.org/t/p/w500/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg",
         "trailer": "https://www.youtube.com/watch?v=52zHLYf25M0",
@@ -280,7 +292,7 @@
         "rating": 0,
         "genre": "Aventure / Comédie / Fantastique",
         "poster": "https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
-        "trailer": "https://www.youtube.com/watch?v=nIw1O3zvOfE",
+        "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
         "release_date": "2026-12-23",
         "overview": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
         "tagline": "Deux mondes s'affrontent. Une ultime partie.",
@@ -289,7 +301,7 @@
     },
     {
         "title": "I Play Rocky",
-        "rating": 8.223,
+        "rating": 8.198,
         "genre": "Drame / Histoire",
         "poster": "https://image.tmdb.org/t/p/w500/kFR4ItqqxZM39agxutDU8GJjBLe.jpg",
         "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc",
@@ -361,7 +373,7 @@
     },
     {
         "title": "The Last Pickpocket in New York",
-        "rating": 7.392,
+        "rating": 7.267,
         "genre": "Crime / Drame / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/xj49i0ZKIgDibBOn6TdbhFusHVo.jpg",
         "trailer": "https://www.youtube.com/watch?v=iXA7BmrBBxs",
@@ -589,7 +601,7 @@
     },
     {
         "title": "Six Mois dans la Maison Rose et Bleue",
-        "rating": 0,
+        "rating": 8,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/yv8VgRmggUXbNtz7qbiVetww5Xr.jpg",
         "trailer": "https://www.youtube.com/watch?v=GS1vVztjkGM",
@@ -613,7 +625,7 @@
     },
     {
         "title": "Je vois des immeubles tomber comme la foudre",
-        "rating": 5,
+        "rating": 5.167,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/74i91K9bufHaMJ4LslBWk7CrNbt.jpg",
         "trailer": "https://www.youtube.com/watch?v=sk7NF_LWhLs",
@@ -661,7 +673,7 @@
     },
     {
         "title": "Dune : Troisième partie",
-        "rating": 7.044,
+        "rating": 7.208,
         "genre": "Science-fiction / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
         "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
@@ -673,7 +685,7 @@
     },
     {
         "title": "Avengers : Doomsday",
-        "rating": 6.9,
+        "rating": 6.748,
         "genre": "Science-fiction / Action / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
         "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
@@ -733,7 +745,7 @@
     },
     {
         "title": "2 Aile Arasında",
-        "rating": 6.833,
+        "rating": 6.769,
         "genre": "Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
         "trailer": null,
@@ -853,7 +865,7 @@
     },
     {
         "title": "Changer l'Eau des Fleurs",
-        "rating": 6.981,
+        "rating": 7.051,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg",
         "trailer": "https://www.youtube.com/watch?v=ibCmP-OqBdQ",
@@ -889,7 +901,7 @@
     },
     {
         "title": "Le Chat Chapeauté",
-        "rating": 7.255,
+        "rating": 7.3,
         "genre": "Animation / Fantastique / Aventure / Famille / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg",
         "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
@@ -901,7 +913,7 @@
     },
     {
         "title": "Wildwood : La prophétie de la forêt",
-        "rating": 8.285,
+        "rating": 8.3,
         "genre": "Animation / Aventure / Fantastique",
         "poster": "https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg",
         "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII",
@@ -1093,7 +1105,7 @@
     },
     {
         "title": "A jamais les premières",
-        "rating": 7.139,
+        "rating": 7.1,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/iCl5UqLHTrJ40ld6dt4QNNoy0gy.jpg",
         "trailer": null,
@@ -1129,7 +1141,7 @@
     },
     {
         "title": "Du fioul dans les artères",
-        "rating": 7.125,
+        "rating": 6.962,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/f2MApfmXnpDnWhLEA0k6bZo8kOl.jpg",
         "trailer": null,
@@ -1141,7 +1153,7 @@
     },
     {
         "title": "Violent Night 2",
-        "rating": 6.883,
+        "rating": 6.885,
         "genre": "Action / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/ePEcLaU1Rqt3CTCOVhOBDyk9x4i.jpg",
         "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
@@ -1153,7 +1165,7 @@
     },
     {
         "title": "Mon beau-père, ma belle-fille et moi",
-        "rating": 7.009,
+        "rating": 7.003,
         "genre": "Comédie / Romance",
         "poster": "https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
         "trailer": "https://www.youtube.com/watch?v=9CKu3WoMYCg",
@@ -1165,7 +1177,7 @@
     },
     {
         "title": "You Can See Everything",
-        "rating": 8.335,
+        "rating": 8.339,
         "genre": "Documentaire",
         "poster": "https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
         "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
@@ -1321,7 +1333,7 @@
     },
     {
         "title": "Astérix : Le Royaume de Nubie",
-        "rating": 6.021,
+        "rating": 6,
         "genre": "Animation / Aventure / Comédie / Famille / Fantastique",
         "poster": "https://image.tmdb.org/t/p/w500/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
         "trailer": "https://www.youtube.com/watch?v=JaRX_L9nlaQ",
@@ -1417,7 +1429,7 @@
     },
     {
         "title": "Congo Boy",
-        "rating": 6.571,
+        "rating": 6.6,
         "genre": "Drame / Musique",
         "poster": "https://image.tmdb.org/t/p/w500/sx7nDO5b4bj46u2BXbe34b5cph4.jpg",
         "trailer": "https://www.youtube.com/watch?v=MZIcLNFK4rU",
@@ -1429,7 +1441,7 @@
     },
     {
         "title": "George Michael : The Faith Tour",
-        "rating": 8.5,
+        "rating": 8.7,
         "genre": "Musique",
         "poster": "https://image.tmdb.org/t/p/w500/gTKOAwYaixB3V4JHI8LWCKazHWm.jpg",
         "trailer": "https://www.youtube.com/watch?v=H_NwyHRY9yk",
@@ -1441,7 +1453,7 @@
     },
     {
         "title": "Paper Tiger",
-        "rating": 7,
+        "rating": 7.023,
         "genre": "Crime / Drame / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
         "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
@@ -1573,7 +1585,7 @@
     },
     {
         "title": "Un bon petit soldat",
-        "rating": 7,
+        "rating": 7.037,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/8PbPm4pnl6uepMQHaJLQYP1d8tj.jpg",
         "trailer": "https://www.youtube.com/watch?v=hOFq7J4fmhY",
@@ -1777,7 +1789,7 @@
     },
     {
         "title": "Hunger Games : Lever de soleil sur la moisson",
-        "rating": 7.601,
+        "rating": 7.586,
         "genre": "Science-fiction / Action / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg",
         "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
@@ -1933,7 +1945,7 @@
     },
     {
         "title": "Comment braquer une banque",
-        "rating": 6.727,
+        "rating": 6.73,
         "genre": "Action / Crime / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/uvTMQzEU3b4GJLVv2HD318rb1sB.jpg",
         "trailer": "https://www.youtube.com/watch?v=MVvWKh336m4",
@@ -1945,7 +1957,7 @@
     },
     {
         "title": "Infirmary",
-        "rating": 5.1,
+        "rating": 5.162,
         "genre": "Horreur",
         "poster": "https://image.tmdb.org/t/p/w500/n9MospSE1BoXx2gNJdR6gnWbEzd.jpg",
         "trailer": "https://www.youtube.com/watch?v=gN1LMAwyvGY",
@@ -1957,7 +1969,7 @@
     },
     {
         "title": "Scrooge",
-        "rating": 7.497,
+        "rating": 7.5,
         "genre": "Fantastique / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/9RCnWkVOevfAVuSkYkQOg1k8QvO.jpg",
         "trailer": "https://www.youtube.com/watch?v=D-n-lqKVr78",
