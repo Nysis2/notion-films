@@ -1,15 +1,159 @@
 [
     {
-        "title": "Plastic Skies",
+        "title": "The Metropolitan Opera: La Fanciulla del West",
+        "rating": 0,
+        "genre": "Musique",
+        "poster": "https://image.tmdb.org/t/p/w500/73lJaerj5Z5I9BJdLkSXWPwhkCf.jpg",
+        "trailer": null,
+        "release_date": "2026-12-23",
+        "overview": "",
+        "tagline": "",
+        "runtime": 195,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/um72ZqzwtW0UJlx8yOSZgyzAPkR.jpg"
+    },
+    {
+        "title": "Charlotte Cardin: Midnight, mon amour - Le Film",
+        "rating": 0,
+        "genre": "Musique",
+        "poster": "https://image.tmdb.org/t/p/w500/5yKNUx3oFwy3yw0Vt5dXn4vQItP.jpg",
+        "trailer": null,
+        "release_date": "2026-12-21",
+        "overview": "",
+        "tagline": "",
+        "runtime": 0,
+        "backdrop": null
+    },
+    {
+        "title": "Les yeux de l’Arménie",
+        "rating": 10,
+        "genre": "Mystère / Comédie / Drame",
+        "poster": "https://image.tmdb.org/t/p/w500/8uG0WSB4XXAiqhDEx5mfjmeIHwL.jpg",
+        "trailer": null,
+        "release_date": "2026-12-18",
+        "overview": "À l’aube d’un grand départ vers l’Arménie, deux amis s’apprêtent à vivre un voyage hors du temps, entre errances urbaines, rencontres étranges et quête d’un mystérieux apaisement. Mais très vite, un détail cloche : leurs souvenirs se brouillent, la réalité se fissure, et le périple prend des allures de rêve éveillé dont aucun des deux ne semble maîtriser la sortie.",
+        "tagline": "",
+        "runtime": 56,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/iwyhxkqr0qEsxMvu35PrOivsngQ.jpg"
+    },
+    {
+        "title": "Gagne ton ciel",
+        "rating": 6,
+        "genre": "Drame / Mystère / Thriller",
+        "poster": "https://image.tmdb.org/t/p/w500/9elkqiEjuJEYVr2p4XsmHyTySlM.jpg",
+        "trailer": "https://www.youtube.com/watch?v=rhrZNNaE6Sk",
+        "release_date": "2027-01-06",
+        "overview": "À l'aube de ses cinquante ans, Nacer Belkacem rêve d'une vie meilleure. Pourtant, au fil des ans, il s'est forgé une réputation enviable aux yeux de tous : un père de famille aimant, un mari heureux, un employé modèle et un citoyen respecté. Mais le vernis se fissure. Sous une surface en apparence parfaite, Nacer a accumulé les dépenses, fait des investissements douteux et croule sous les dettes. Au bord de la ruine, il élabore un plan désespéré pour tenter de s'en sortir. On n'a qu'une vie pour gagner sa place au paradis…",
+        "tagline": "",
+        "runtime": 116,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/2jU5fl5gcTcZsjHbW9xnz0XwGdl.jpg"
+    },
+    {
+        "title": "Cœur secret",
         "rating": 0,
         "genre": "Documentaire",
-        "poster": "https://image.tmdb.org/t/p/w500/wORL5YUTRWqzIk6hlZ3V7yUP9mC.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/w5PHE7LH3vrcCwrIZ0u4msucjXq.jpg",
         "trailer": null,
-        "release_date": "2026-12-28",
-        "overview": "Un film qui explore la couleur et la texture grâce à différentes manipulations avec les saturations et les nuances d'une image.",
+        "release_date": "2027-01-06",
+        "overview": "En l’espace de 4 ans, Lilou est sortie du secret. Elle est devenue une femme de 64 ans qui aime bricoler, jardiner, faire du vélo et s’occuper de ses petits-enfants. En accompagnant sa transformation, j’ai filmé une famille qui panse ses plaies et réinvente une place pour chacun·e. Cette famille est la mienne, Lilou est mon père.",
         "tagline": "",
-        "runtime": 4,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/95xMnWo8SRrJ3t6T8xgsOTeMctM.jpg"
+        "runtime": 88,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/2zghQ20lD3IZ1LjSRICJJmCWyVi.jpg"
+    },
+    {
+        "title": "20H02",
+        "rating": 0,
+        "genre": "Thriller / Drame",
+        "poster": "https://image.tmdb.org/t/p/w500None",
+        "trailer": null,
+        "release_date": "2027-01-01",
+        "overview": "À la TV, les résultats des élections présidentielles tombent : l'extrême-droite est élue. Ayman et Zeineb n'ont plus de nouvelles de leur petit-frère Yacine. Il est dehors. Mais dans les rues, des groupes identitaires font la loi. Zeineb veut sortir le chercher.",
+        "tagline": "",
+        "runtime": 14,
+        "backdrop": null
+    },
+    {
+        "title": "Le joueur",
+        "rating": 0,
+        "genre": "Drame / Thriller",
+        "poster": "https://image.tmdb.org/t/p/w500/s5KFSpzZXurM9a51Oh1s89Z3lLP.jpg",
+        "trailer": null,
+        "release_date": "2027-01-06",
+        "overview": "Ivan Katz, metteur en scène de théâtre et joueur pathologique, brûle sa vie dans les jeux d'argent. Lors d’une nuit fatidique, il joue et perd la totalité de la subvention de sa nouvelle pièce : Platonov de Tchekhov. Pour se refaire et sauver son spectacle, Ivan décide d’entrer dans des parties clandestines de poker. Tout en répétant Platonov le jour, Ivan plonge dans l’univers vertigineux et dangereux du jeu la nuit…",
+        "tagline": "",
+        "runtime": 103,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ma74qCnAqLDXPhenkJVSIDgqtUj.jpg"
+    },
+    {
+        "title": "C'est de quel côté la Seine ?",
+        "rating": 0,
+        "genre": "Drame / Mystère / Histoire / Romance / Thriller",
+        "poster": "https://image.tmdb.org/t/p/w500/3AQ5uz2CwI7NDgZaGBxLJuuRLwp.jpg",
+        "trailer": null,
+        "release_date": "2027-01-01",
+        "overview": "A Paris, lorsqu’un jeune artiste découvre une mystérieuse noyée, son obsession de l’immortaliser dans un portrait menace sa raison. Des décennies plus tard, le tableau refait surface, consumant une jeune journaliste dont la quête de vérité brouille la frontière entre mémoire, mythe et folie.  -  Paris, When a young artist discovers a mysterious drowned woman, his obsession to immortalize her in a portrait threatens his sanity. Decades later, the painting resurfaces, consuming a young journalist whose pursuit of the truth blurs the line between memory, myth, and madness.",
+        "tagline": "",
+        "runtime": 60,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ln09Ou6lu2SUBI8BjKlRItT4176.jpg"
+    },
+    {
+        "title": "Un Cœur Fidèle",
+        "rating": 6.4,
+        "genre": "Drame",
+        "poster": "https://image.tmdb.org/t/p/w500/iUCV7T8zGIAF4YAMFzeyMECYueP.jpg",
+        "trailer": "https://www.youtube.com/watch?v=dKmRtws2W7o",
+        "release_date": "2027-01-06",
+        "overview": "Une adolescente part vivre chez sa grand-mère avec sa mère à la suite du divorce de ses parents.",
+        "tagline": "",
+        "runtime": 99,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/fyhPRqMASrPWYITtvPsbNlRRbmq.jpg"
+    },
+    {
+        "title": "En haut de la pile",
+        "rating": 0,
+        "genre": "Drame / Comédie",
+        "poster": "https://image.tmdb.org/t/p/w500/mKGleSRpjnFhnzU2vSvZwxJEuPc.jpg",
+        "trailer": null,
+        "release_date": "2027-01-06",
+        "overview": "Arthur et Maxime rêvent d’être parents, quitte à devenir hors la loi. Leurs proches décident de s’en mêler, chacun avec ses convictions et ses idées.... Le problème, c'est qu'elles ne sont pas toutes bonnes !",
+        "tagline": "",
+        "runtime": 100,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rBeUElAB1KpA7x79oPs94mZWMGB.jpg"
+    },
+    {
+        "title": "La conscience politique",
+        "rating": 0,
+        "genre": "Documentaire",
+        "poster": "https://image.tmdb.org/t/p/w500/ltomxIMHNKQVg53VyQc3xudyWS8.jpg",
+        "trailer": null,
+        "release_date": "2027-01-06",
+        "overview": "« La Conscience Politique » dresse le portrait intimiste du philosophe et sociologue Geoffroy de Lagasnerie. Le film explore comment la pensée radicale de l’auteur prend racine dans sa biographie, ses amitiés, et son engagement politique.",
+        "tagline": "",
+        "runtime": 78,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/qSjXe9H7bOilBqr2iNA4VXbGPqu.jpg"
+    },
+    {
+        "title": "Les Souvenirs",
+        "rating": 7.7,
+        "genre": "Drame",
+        "poster": "https://image.tmdb.org/t/p/w500/9hShb0eM5G8MLRtl97VaxY9VoUC.jpg",
+        "trailer": null,
+        "release_date": "2027-01-06",
+        "overview": "Yuta se rend dans une petite ville de Kyushu pour prendre soin de son beau-père Makoto, qui se remet d’une fracture à la jambe. Tout en l’aidant dans son studio photo traditionnel, il commence à filmer les détails du quotidien et partage ces images avec sa femme Yuki et leur fille Hana, restées à Tokyo. Au fil de ces échanges se dessine le portrait d’une famille unie par les souvenirs.",
+        "tagline": "",
+        "runtime": 97,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/5XFaZZj1AsT4dQ7k18B1L7P1zLd.jpg"
+    },
+    {
+        "title": "Werwulf : la bête maudite",
+        "rating": 7.643,
+        "genre": "Horreur",
+        "poster": "https://image.tmdb.org/t/p/w500/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg",
+        "trailer": "https://www.youtube.com/watch?v=CL1EFACsWag",
+        "release_date": "2027-01-06",
+        "overview": "L’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n’a vu sème la destruction dans un village.",
+        "tagline": "Il dévore tout le genre humain.",
+        "runtime": 120,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1FJ1T657TcQFqavlf4blZayajOr.jpg"
     },
     {
         "title": "PERFIDIA",
@@ -36,18 +180,6 @@
         "backdrop": "https://image.tmdb.org/t/p/w1280/lf8jnLG5seI21WkLp34ZIhfOOEb.jpg"
     },
     {
-        "title": "ATCHOUM",
-        "rating": 0,
-        "genre": "",
-        "poster": "https://image.tmdb.org/t/p/w500None",
-        "trailer": null,
-        "release_date": "2026-12-25",
-        "overview": "Un papi monte sur le toit de sa maison pour réparer son antenne TV cassé.",
-        "tagline": "",
-        "runtime": 2,
-        "backdrop": null
-    },
-    {
         "title": "A Christmas Tree",
         "rating": 8,
         "genre": "Comédie / Romance / Drame",
@@ -58,18 +190,6 @@
         "tagline": "",
         "runtime": 9,
         "backdrop": "https://image.tmdb.org/t/p/w1280/pjy5IacEidcIABCxvEMBIYKmYAk.jpg"
-    },
-    {
-        "title": "Meeting the Buddha",
-        "rating": 0,
-        "genre": "Documentaire",
-        "poster": "https://image.tmdb.org/t/p/w500/qvFWfr5Pk20zOrEpCOqstIumW8K.jpg",
-        "trailer": "https://www.youtube.com/watch?v=WercQxySY5M",
-        "release_date": "2026-11-18",
-        "overview": "",
-        "tagline": "",
-        "runtime": 144,
-        "backdrop": null
     },
     {
         "title": "The Black Angel and the Aquarium of Lyon",
@@ -118,18 +238,6 @@
         "tagline": "",
         "runtime": 52,
         "backdrop": "https://image.tmdb.org/t/p/w1280/plS0kdFr9DTVXfyVzr4gyAl8twp.jpg"
-    },
-    {
-        "title": "BERGER",
-        "rating": 0,
-        "genre": "",
-        "poster": "https://image.tmdb.org/t/p/w500/3URgNpe2MWyX1jE1oHRbKoc94XM.jpg",
-        "trailer": null,
-        "release_date": "2026-11-20",
-        "overview": "Le portrait intime d’une danseuse classique, Salomé, piégée dans une situation d’emprise. La confusion des sentiments chez cette jeune femme propulsée au rang d’actrice par un cinéaste parisien en vue, Dännel. L’incompréhension face à l’attirance pour cet homme devenu objet de son fantasme sexuel. Le silence, la douleur et, face à l’indicible, la honte qui s’inscrit au plus profond.",
-        "tagline": "",
-        "runtime": 24,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/qOLbtSCc8NYHIrxHEr5vkWhDMdY.jpg"
     },
     {
         "title": "Ruy Blas",
@@ -229,7 +337,7 @@
     },
     {
         "title": "King",
-        "rating": 5.9,
+        "rating": 5.7,
         "genre": "Action / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
         "trailer": "https://www.youtube.com/watch?v=6AEju7_sZxg",
@@ -408,18 +516,6 @@
         "backdrop": null
     },
     {
-        "title": "La Fête de l'automne",
-        "rating": 0,
-        "genre": "",
-        "poster": "https://image.tmdb.org/t/p/w500None",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "Ce matin-là, les marmottons Mo, Yaya et Pic se réveillent tout excités : c’est la fête de l’automne ! Maman marmotte demande à ses enfants d'aller ramasser des noisettes pour le gâteau. Mais lorsqu’ils arrivent au grand noisetier, Grouton a déjà tout récolté. Malgré leurs supplications, il refuse de partager.",
-        "tagline": "",
-        "runtime": 8,
-        "backdrop": null
-    },
-    {
         "title": "HIHAN TV !",
         "rating": 0,
         "genre": "Musique",
@@ -468,20 +564,8 @@
         "backdrop": null
     },
     {
-        "title": "Fais-moi un signe",
-        "rating": 7.182,
-        "genre": "Drame",
-        "poster": "https://image.tmdb.org/t/p/w500/12FXzILAlbkj8AIU4n1rOby97VN.jpg",
-        "trailer": "https://www.youtube.com/watch?v=-j7g027F6W0",
-        "release_date": "2026-11-18",
-        "overview": "Enfant, Haru ne voyait pas la différence : avec ses parents sourds, tout était simple, empli d’amour et de complicité. Mais en grandissant, il découvre le poids du regard des autres et la force des mots – ceux qui échappent à son père et sa mère. Entre joies et frustrations, Haru apprend que « parler » peut parfois autant unir qu’éloigner.",
-        "tagline": "",
-        "runtime": 105,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/uFp5Jc96XC9QU1A2QdJSqvXUBYs.jpg"
-    },
-    {
         "title": "Le Procès",
-        "rating": 7,
+        "rating": 6.857,
         "genre": "Drame",
         "poster": "https://image.tmdb.org/t/p/w500/axXlvp9dla34Or72Kp44NjeSNxJ.jpg",
         "trailer": "https://www.youtube.com/watch?v=7raKJKp46Z0",
@@ -505,7 +589,7 @@
     },
     {
         "title": "Solo Mamma",
-        "rating": 7.1,
+        "rating": 7.083,
         "genre": "Comédie / Drame",
         "poster": "https://image.tmdb.org/t/p/w500/uVywE9RKcJ8Anbv8XmkI7Q2Vew6.jpg",
         "trailer": "https://www.youtube.com/watch?v=5C5Ydvv2qIY",
@@ -529,7 +613,7 @@
     },
     {
         "title": "The Baltimorons - Noël à Baltimore",
-        "rating": 6.437,
+        "rating": 6.445,
         "genre": "Comédie / Drame / Romance",
         "poster": "https://image.tmdb.org/t/p/w500/fYzKSqz29Lr08j7g49EhPV8XsSX.jpg",
         "trailer": "https://www.youtube.com/watch?v=F6t-h68UuhI",
@@ -553,7 +637,7 @@
     },
     {
         "title": "Fatherland",
-        "rating": 7.1,
+        "rating": 7.124,
         "genre": "Drame / Histoire",
         "poster": "https://image.tmdb.org/t/p/w500/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg",
         "trailer": "https://www.youtube.com/watch?v=52zHLYf25M0",
@@ -577,7 +661,7 @@
     },
     {
         "title": "Behemoth!",
-        "rating": 6.991,
+        "rating": 7.009,
         "genre": "Musique / Drame",
         "poster": "https://image.tmdb.org/t/p/w500/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
         "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E",
@@ -589,7 +673,7 @@
     },
     {
         "title": "Angry Birds : La grande envolée",
-        "rating": 7,
+        "rating": 6.906,
         "genre": "Aventure / Animation / Comédie / Famille / Science-fiction",
         "poster": "https://image.tmdb.org/t/p/w500/fzbkRRQYPfDn5iWHGo4rKFpyDXg.jpg",
         "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY",
@@ -601,7 +685,7 @@
     },
     {
         "title": "Jumanji : Bienvenue dans notre Monde",
-        "rating": 6.721,
+        "rating": 6.866,
         "genre": "Aventure / Comédie / Fantastique",
         "poster": "https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
         "trailer": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
@@ -613,7 +697,7 @@
     },
     {
         "title": "I Play Rocky",
-        "rating": 8.13,
+        "rating": 8.199,
         "genre": "Drame / Histoire",
         "poster": "https://image.tmdb.org/t/p/w500/kFR4ItqqxZM39agxutDU8GJjBLe.jpg",
         "trailer": "https://www.youtube.com/watch?v=jq5oCjhQtIc",
@@ -622,30 +706,6 @@
         "tagline": "",
         "runtime": 128,
         "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg"
-    },
-    {
-        "title": "La femme au corset qui tue",
-        "rating": 0,
-        "genre": "Documentaire",
-        "poster": "https://image.tmdb.org/t/p/w500/nQ2OdT7BQtrCrAtKp3IrySZ24YT.jpg",
-        "trailer": null,
-        "release_date": "2026-12-15",
-        "overview": "Dans les rues du quartier St Pierre du vieux Bordeaux, rode toujours le fantôme de deux figures sulfureuses des années 70 : l’artiste érotomane Pierre Molinier et son amie, Cécile, la tenancière de la boutique Le corset qui tue. Derrière ce nom provocateur, une légende : cette femme se vantait d’avoir tué un homme, vêtue d’un simple corset. Cette égérie aux origines modestes, a disparu au début des années 90. Qui était-elle ? Qu'est-elle devenue ? Entre récit légendaire et réalité́ factuelle, la vie de Cécile suscite de nombreux fantasmes et révèle, au-delà de son époque, la condition féminine d’hier et d’aujourd’hui.",
-        "tagline": "",
-        "runtime": 52,
-        "backdrop": null
-    },
-    {
-        "title": "Cinq minutes à gagner",
-        "rating": 0,
-        "genre": "Documentaire",
-        "poster": "https://image.tmdb.org/t/p/w500None",
-        "trailer": null,
-        "release_date": "2026-12-18",
-        "overview": "La géographie des bandes dans les catacombes de Paris, super court métrage qui suit nuage et sa bande.",
-        "tagline": "",
-        "runtime": 5,
-        "backdrop": null
     },
     {
         "title": "Sommes-nous seules dans l'univers ?",
@@ -685,7 +745,7 @@
     },
     {
         "title": "The Last Pickpocket in New York",
-        "rating": 7.019,
+        "rating": 7.027,
         "genre": "Crime / Drame / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/xj49i0ZKIgDibBOn6TdbhFusHVo.jpg",
         "trailer": "https://www.youtube.com/watch?v=iXA7BmrBBxs",
@@ -694,18 +754,6 @@
         "tagline": "",
         "runtime": 88,
         "backdrop": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg"
-    },
-    {
-        "title": "蚵豐村",
-        "rating": 6.5,
-        "genre": "Drame",
-        "poster": "https://image.tmdb.org/t/p/w500/yh8znoLbPYxJ2PNYQbibH9Oot6W.jpg",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "L'histoire d'un retour dans un foyer auquel on ne peut plus revenir. Dans le coin le plus reculé du sud de Taïwan, un village côtier en déclin se prépare pour un nouveau carnaval en l'honneur du dieu de la mer. Sheng, qui a quitté le village pour la capitale Taipei il y a des années, revient, surjouant sa réussite économique.",
-        "tagline": "",
-        "runtime": 91,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/7SteF38v7UYCamv7MzFE1TqeDQU.jpg"
     },
     {
         "title": "Le Noël d'Ernest et Célestine",
@@ -720,18 +768,6 @@
         "backdrop": "https://image.tmdb.org/t/p/w1280/d9fdoxoPKpHsdEZXDsUqRAHnRjI.jpg"
     },
     {
-        "title": "ஜான் டோ",
-        "rating": 6.833,
-        "genre": "Action / Mystère / Thriller",
-        "poster": "https://image.tmdb.org/t/p/w500/nt7ErINVZAJ3PIprfSYJJshaFJc.jpg",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "Un policier enquête sur la disparition d’un jeune garçon et cherche à établir l’identité d’un enfant retrouvé mort. Au fil de ses investigations, une autre affaire de disparition se dessine et révèle un inquiétant schéma : plusieurs enfants semblent avoir disparu dans la région. Entre secrets, fausses pistes et zones d’ombre, l’enquête plonge le policier dans une affaire criminelle aussi troublante que dangereuse.",
-        "tagline": "",
-        "runtime": 149,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/phqVN0jRiLT8PqYc7TUqQ6HrGBx.jpg"
-    },
-    {
         "title": "Golden Retriever",
         "rating": 10,
         "genre": "Drame",
@@ -741,18 +777,6 @@
         "overview": "Deux lycéennes sur un pont, un moment qui s'apprête à changer une vie.",
         "tagline": "\"Fais gaffe à pas tomber...!\"",
         "runtime": 3,
-        "backdrop": null
-    },
-    {
-        "title": "Le corps dansant",
-        "rating": 0,
-        "genre": "",
-        "poster": "https://image.tmdb.org/t/p/w500/jc8QHvV7b9fN0A8tOSx54XlFPYL.jpg",
-        "trailer": null,
-        "release_date": "2026-12-10",
-        "overview": "Un film explorant le mouvement, et les textures corporelles.",
-        "tagline": "",
-        "runtime": 2,
         "backdrop": null
     },
     {
@@ -766,18 +790,6 @@
         "tagline": "la crise",
         "runtime": 4,
         "backdrop": null
-    },
-    {
-        "title": "Avant L' oubli",
-        "rating": 0,
-        "genre": "Thriller / Drame",
-        "poster": "https://image.tmdb.org/t/p/w500/ucZsRDTwPkdsvgRehX6xRNUyUZU.jpg",
-        "trailer": null,
-        "release_date": "2026-12-05",
-        "overview": "Tourmenté par la banalisation de la violence, Lucas cherche à faire entendre sa voix dans un monde où tout est éphémère. C'est un adolescent révolté mais il se retrouve vite démuni face aux violences policières lors d'une manifestation où il perd sa sœur Julia. À partir de là, il sombre dans les addictions, en quête de sens et de sensations. Comment supporter le silence des gens face aux atrocités perpétuelles ? Comment ne pas baisser les bras devant cette indifférence collective ?  Un autre élément tourmente Lucas, une fille, Solédane. Mystérieuse, elle semble liée à la mort. Est-elle une invention de Lucas, produit de son imagination ? Est-elle la voie de l'espoir face au silence institutionnel ?",
-        "tagline": "Dans une societé qui baigne dans la violence, un groupe de jeune se révoltent face au monde actuel",
-        "runtime": 4,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/6IifJEa9ko1gyQCMVaXfTE8gK5K.jpg"
     },
     {
         "title": "Les Feuilles Mortes",
@@ -864,18 +876,6 @@
         "backdrop": "https://image.tmdb.org/t/p/w1280/tvd38hTtDf9VzWlApQI2ANtwXK3.jpg"
     },
     {
-        "title": "Camembert",
-        "rating": 6.65,
-        "genre": "Comédie",
-        "poster": "https://image.tmdb.org/t/p/w500/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Mais le clan Roussel n’est pas exactement comme les autres : France, l’impressionnante maîtresse de maison, est la directrice d’un prestigieux festival de photographie. Autour d’elle gravitent un amant tout aussi brillant et cultivé, un père professeur de philosophie, un fils journaliste, une sœur professeur aux beaux-arts et un neveu en prépa littéraire. Stan découvre alors la tradition familiale : à chaque anniversaire de France, on lance une partie de Trivial Pursuit. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…",
-        "tagline": "Chaque famille a ses règles du jeu.",
-        "runtime": 92,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/s81ElK32D29xS9B6U44NNYl4qbx.jpg"
-    },
-    {
         "title": "Je vois des immeubles tomber comme la foudre",
         "rating": 6.3,
         "genre": "Drame",
@@ -901,7 +901,7 @@
     },
     {
         "title": "La bola negra",
-        "rating": 7.795,
+        "rating": 7.787,
         "genre": "Drame / Guerre",
         "poster": "https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg",
         "trailer": "https://www.youtube.com/watch?v=lBVxKt0gKDY",
@@ -913,7 +913,7 @@
     },
     {
         "title": "Dune : Troisième partie",
-        "rating": 7.416,
+        "rating": 7.414,
         "genre": "Science-fiction / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
         "trailer": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
@@ -925,7 +925,7 @@
     },
     {
         "title": "Avengers : Doomsday",
-        "rating": 6.533,
+        "rating": 6.528,
         "genre": "Science-fiction / Action / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
         "trailer": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
@@ -934,30 +934,6 @@
         "tagline": "",
         "runtime": 165,
         "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg"
-    },
-    {
-        "title": "Dernier coup de chapeau pour Capelito",
-        "rating": 0,
-        "genre": "",
-        "poster": "https://image.tmdb.org/t/p/w500/yWvZ2LEs1VgxFZ2p1bnZgxEJNzt.jpg",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "Après plusieurs épisodes au cinéma, Capelito s’apprête à tirer sa révérence. L’occasion pour lui de révéler, dans une ultime série de courts, plusieurs facettes de son personnage et, notamment, l’origine du curieux pouvoir de son nez magique.",
-        "tagline": "",
-        "runtime": 40,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/1WaWHOWt1nZSzo6JLUmcavYvfeP.jpg"
-    },
-    {
-        "title": "BTS WORLD TOUR [ARIRANG] in Kaohsiung",
-        "rating": 0,
-        "genre": "Musique",
-        "poster": "https://image.tmdb.org/t/p/w500/kbwAR849GqMmZs01Uwm5MXL6CWd.jpg",
-        "trailer": null,
-        "release_date": "2026-11-21",
-        "overview": "",
-        "tagline": "",
-        "runtime": 180,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/aYjogDhuege2grxfxnNu9NDOqPA.jpg"
     },
     {
         "title": "NIGHT RIDE IN BUDAPEST",
@@ -1021,7 +997,7 @@
     },
     {
         "title": "Mariage au goût d'orange",
-        "rating": 6.712,
+        "rating": 6.804,
         "genre": "Drame / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
         "trailer": null,
@@ -1117,7 +1093,7 @@
     },
     {
         "title": "Le Chat Chapeauté",
-        "rating": 7.016,
+        "rating": 6.952,
         "genre": "Animation / Fantastique / Aventure / Famille / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg",
         "trailer": "https://www.youtube.com/watch?v=tkZpcypT8Z4",
@@ -1129,7 +1105,7 @@
     },
     {
         "title": "Wildwood : La prophétie de la forêt",
-        "rating": 8.226,
+        "rating": 8.218,
         "genre": "Animation / Aventure / Fantastique",
         "poster": "https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg",
         "trailer": "https://www.youtube.com/watch?v=bJQGtSeLPII",
@@ -1345,7 +1321,7 @@
     },
     {
         "title": "Violent Night 2",
-        "rating": 7.023,
+        "rating": 7.014,
         "genre": "Action / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/ePEcLaU1Rqt3CTCOVhOBDyk9x4i.jpg",
         "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
@@ -1357,7 +1333,7 @@
     },
     {
         "title": "Mon beau-père, ma belle-fille et moi",
-        "rating": 6.9,
+        "rating": 6.866,
         "genre": "Comédie / Romance",
         "poster": "https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
         "trailer": "https://www.youtube.com/watch?v=9CKu3WoMYCg",
@@ -1369,7 +1345,7 @@
     },
     {
         "title": "You Can See Everything",
-        "rating": 8.256,
+        "rating": 8.2,
         "genre": "Documentaire",
         "poster": "https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
         "trailer": "https://www.youtube.com/watch?v=IEx8D1Wb__U",
@@ -1477,7 +1453,7 @@
     },
     {
         "title": "Astérix : Le Royaume de Nubie",
-        "rating": 5.957,
+        "rating": 5.958,
         "genre": "Animation / Aventure / Comédie / Famille / Fantastique",
         "poster": "https://image.tmdb.org/t/p/w500/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
         "trailer": "https://www.youtube.com/watch?v=JaRX_L9nlaQ",
@@ -1488,32 +1464,8 @@
         "backdrop": "https://image.tmdb.org/t/p/w1280/gFbCOBwB9qEptHJY230sNCsyZfX.jpg"
     },
     {
-        "title": "RWOAAAR",
-        "rating": 0,
-        "genre": "",
-        "poster": "https://image.tmdb.org/t/p/w500/ky6gaor8hDCmbpAXODTvR8Ohdxb.jpg",
-        "trailer": null,
-        "release_date": "2026-11-21",
-        "overview": "3ème volet de la saga RWOAR.  Titre provisoire.",
-        "tagline": "",
-        "runtime": 24,
-        "backdrop": null
-    },
-    {
-        "title": "Moldavie : voyage en Gagaouzie",
-        "rating": 0,
-        "genre": "",
-        "poster": "https://image.tmdb.org/t/p/w500None",
-        "trailer": null,
-        "release_date": "2026-11-21",
-        "overview": "Ces derniers temps la Gagaouzie, région autonome pro-russe au cœur de la Moldavie, à la frontière sud de l’Ukraine, est devenue stratégique dans le grand jeu entre l’Est et l’Ouest. Moscou en a fait un terrain d’entraînement pour y développer sa guerre hybride contre la Moldavie pro européenne de la présidente Maia Sandu.",
-        "tagline": "",
-        "runtime": 25,
-        "backdrop": null
-    },
-    {
         "title": "Demain, je tombe amoureux",
-        "rating": 6.333,
+        "rating": 6.3,
         "genre": "Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/pAXDKVr5qErSlyv9WB3lJ8cdPip.jpg",
         "trailer": null,
@@ -1549,7 +1501,7 @@
     },
     {
         "title": "Paper Tiger",
-        "rating": 7.1,
+        "rating": 7.051,
         "genre": "Crime / Drame / Thriller",
         "poster": "https://image.tmdb.org/t/p/w500/vlWqitWiT34gGVRNMyPnHmCA7q8.jpg",
         "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
@@ -1561,7 +1513,7 @@
     },
     {
         "title": "Le Sabre des gardiens",
-        "rating": 8.2,
+        "rating": 8.1,
         "genre": "Action / Aventure",
         "poster": "https://image.tmdb.org/t/p/w500/ki0ilBYgbOZKUuE1NN53FYWK9zQ.jpg",
         "trailer": "https://www.youtube.com/watch?v=7jkL4-uYriY",
@@ -1573,7 +1525,7 @@
     },
     {
         "title": "Billie, à la croisée des mondes",
-        "rating": 6.472,
+        "rating": 6.466,
         "genre": "Aventure / Animation / Famille / Fantastique / Comédie",
         "poster": "https://image.tmdb.org/t/p/w500/oifSgkd0jb7ycHUld3IKRVCvmyZ.jpg",
         "trailer": "https://www.youtube.com/watch?v=9ke5KSOUl-U",
@@ -1620,18 +1572,6 @@
         "backdrop": "https://image.tmdb.org/t/p/w1280/1cNpnQGjfdG89sSE2uozXXGLJ47.jpg"
     },
     {
-        "title": "Arsa",
-        "rating": 0,
-        "genre": "Drame",
-        "poster": "https://image.tmdb.org/t/p/w500/bPpBpqqE6ClwYctwOkpKBvHIsf4.jpg",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "",
-        "tagline": "",
-        "runtime": 94,
-        "backdrop": null
-    },
-    {
         "title": "Merci d'être venu",
         "rating": 4,
         "genre": "Documentaire",
@@ -1666,161 +1606,5 @@
         "tagline": "",
         "runtime": 94,
         "backdrop": "https://image.tmdb.org/t/p/w1280/ZeCiKhDGPuUmhxIfPlHl9iuDmu.jpg"
-    },
-    {
-        "title": "au-dessus du vacarme",
-        "rating": 0,
-        "genre": "",
-        "poster": "https://image.tmdb.org/t/p/w500/cLNYE1pf2N0R0AOOXZadW33kUG4.jpg",
-        "trailer": "https://www.youtube.com/watch?v=OqVikVH2USA",
-        "release_date": "2026-11-18",
-        "overview": "",
-        "tagline": "",
-        "runtime": 24,
-        "backdrop": null
-    },
-    {
-        "title": "Marmottons en délire",
-        "rating": 0,
-        "genre": "Animation",
-        "poster": "https://image.tmdb.org/t/p/w500None",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "Dans la montagne, au pied d'un grand sapin, la naissance de ses triplés chamboule la  vie de Papa marmotte. Débordé mais volontaire, il tente de gérer les biberons, les  couches et les catastrophes en devenir de ses petits tout en laissant Maman marmotte  se reposer. Malgré ses efforts et l’aide du manuel du Super-papa, tout lui échappe : les  bébés sèment le chaos et grimpent partout jusqu'à ce qu'ils découvrent… l'extérieur !",
-        "tagline": "",
-        "runtime": 9,
-        "backdrop": null
-    },
-    {
-        "title": "City Exterminator",
-        "rating": 0,
-        "genre": "Thriller",
-        "poster": "https://image.tmdb.org/t/p/w500None",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "Nabil, un ingénieur ambitieux, a un projet totalitaire de métamorphoser la ville de Beyrouth. Il veut tout détruire pour la reconstruire et cela en implantant des bombes IA vitalistes dans les corps humains. Mais les choses ne se déroulent pas comme prévu lorsqu’il croise le chemin de Sana…",
-        "tagline": "",
-        "runtime": 88,
-        "backdrop": null
-    },
-    {
-        "title": "3670",
-        "rating": 7.4,
-        "genre": "Romance / Drame",
-        "poster": "https://image.tmdb.org/t/p/w500/uUoafeNRGfdVuJarhBuGOJH2PAc.jpg",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "Cheol-jun, jeune défecteur nord-coréen, s’est fait des amis depuis son arrivée au Sud mais leur cache le fait qu'il est gay. Faisant face à un sentiment d'isolement et à une aspiration à des rencontres plus proches et conciliantes, il entreprend d'explorer la dynamique communauté gay de Séoul.",
-        "tagline": "",
-        "runtime": 124,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/d1o28ieGegcKe3c0H0mreUDucAW.jpg"
-    },
-    {
-        "title": "The Weed Eaters",
-        "rating": 4,
-        "genre": "Horreur / Comédie",
-        "poster": "https://image.tmdb.org/t/p/w500/zh9s9Bd1hH2xavW2CEYRRzrHp1r.jpg",
-        "trailer": "https://www.youtube.com/watch?v=LRK48DsmcYQ",
-        "release_date": "2026-11-18",
-        "overview": "Jules passe le réveillon du Nouvel An avec son nouveau petit ami et ses deux potes fumeurs de joints, perdus au fin fond du North Canterbury, lorsqu’ils tombent par hasard sur une cachette de cannabis abandonnée depuis longtemps dans un vieux hangar. Après une petite session et un meurtre accidentel, le cannabis les transforme en cannibales enthousiastes. Pour effacer les traces de leur crime, ils décident de continuer à fumer afin de pouvoir dévorer le cadavre. Que se passera-t-il quand il n’y aura plus de viande ? Qui sera la prochaine victime ?",
-        "tagline": "",
-        "runtime": 81,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/zTntWFd3CNaMqXBPpOPTz4mvt5F.jpg"
-    },
-    {
-        "title": "Jupiter",
-        "rating": 6.9,
-        "genre": "Drame / Thriller",
-        "poster": "https://image.tmdb.org/t/p/w500/8ct7Pvh7Pw4jd8yvmEV282evmQ7.jpg",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse.",
-        "tagline": "",
-        "runtime": 87,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/evfZVmo9kMu83qXTnu4HR8gTFSK.jpg"
-    },
-    {
-        "title": "Hunger Games : Lever de soleil sur la moisson",
-        "rating": 7.6,
-        "genre": "Science-fiction / Action / Aventure",
-        "poster": "https://image.tmdb.org/t/p/w500/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg",
-        "trailer": "https://www.youtube.com/watch?v=Dr060OLTodE",
-        "release_date": "2026-11-18",
-        "overview": "Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le District 12, Haymitch Abernathy essaie de ne pas trop penser à ses chances. Tout ce qui lui importe est d'être avec la fille qu'il aime. Mais lorsque qu'il est appelé, tous ses rêves s'effondrent. Il est arraché à sa famille et à son amour, transporté au Capitole avec les trois autres tributs du District 12 : une jeune amie qui est presque une sœur pour lui, un parieur compulsif, et la fille la plus prétentieuse de la ville. Alors que les Jeux commencent, Haymitch comprend qu'il a été piégé pour échouer. Mais il est prêt à se battre... et faire en sorte que ce combat résonne bien au-delà de l'arène.",
-        "tagline": "",
-        "runtime": 159,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
-    },
-    {
-        "title": "Malika",
-        "rating": 8.3,
-        "genre": "Drame",
-        "poster": "https://image.tmdb.org/t/p/w500/8RkAbZJC0VbO11S6lgr4fQJmIxO.jpg",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "L’incroyable histoire vraie de Malika Bellaribi, la « diva des banlieues » : d’un bidonville de Nanterre jusqu’au Théâtre du Châtelet. Victime d’un grave accident à l’enfance, confrontée aux discriminations et à un drame intime, elle s’accroche à son rêve ambitieux : devenir mezzo-soprano.",
-        "tagline": "",
-        "runtime": 90,
-        "backdrop": null
-    },
-    {
-        "title": "Gabin",
-        "rating": 7.3,
-        "genre": "Documentaire",
-        "poster": "https://image.tmdb.org/t/p/w500/cVEnzhnfFvfwAeqF7hHAj6hPG7t.jpg",
-        "trailer": "https://www.youtube.com/watch?v=_4XmhCbavrs",
-        "release_date": "2026-11-18",
-        "overview": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans.",
-        "tagline": "",
-        "runtime": 105,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/ofuOuq4xd8oF5Q3v5Kg69jfoFhj.jpg"
-    },
-    {
-        "title": "Peleliu : Guerre au paradis",
-        "rating": 7.5,
-        "genre": "Animation / Drame / Guerre",
-        "poster": "https://image.tmdb.org/t/p/w500/7DMd4HL8CPr7FCOSCaHRweSrCjV.jpg",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "Japon, 1944. 10 000 soldats japonais débarquent sur l'île de Peleliu. Tamaru, un aspirant mangaka de 21 ans, est enrôlé malgré lui dans le conflit, tout comme Yoshiki avec qui il va se lier d'amitié. Ensemble, ils s'accrochent à la vie au cœur de cette guerre d'usure. Isolés en plein Pacifique, les soldats japonais sont livrés à eux-mêmes tandis que le conflit mondial touche à sa fin.",
-        "tagline": "",
-        "runtime": 104,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/jKHlGoME9vAnvY8war2aWABSktR.jpg"
-    },
-    {
-        "title": "Ulya",
-        "rating": 6.5,
-        "genre": "Drame",
-        "poster": "https://image.tmdb.org/t/p/w500/4ZWSU2ik4Z4xkubVRhvNNXtcRp9.jpg",
-        "trailer": "https://www.youtube.com/watch?v=BxP4wB8qIAU",
-        "release_date": "2026-11-18",
-        "overview": "Lettonie, 1964. Ulya, une adolescente mesurant près de deux mètres, grandit dans une ferme isolée. Sa taille hors norme inquiète sa famille. Elle est envoyée à Riga pour intégrer une équipe renommée de basket-ball. Confrontée à sa taille et à des questionnements sur son identité, elle se trouve face à un choix : se cacher ou devenir la meilleure joueuse de basket-ball au monde.",
-        "tagline": "",
-        "runtime": 102,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/4AUbTl7sHzYEAZAVlaiB21luaQo.jpg"
-    },
-    {
-        "title": "Tu ne jugeras point",
-        "rating": 0,
-        "genre": "Drame",
-        "poster": "https://image.tmdb.org/t/p/w500/i4lWrf4NhiarB1JmRiufl2Yl8TS.jpg",
-        "trailer": null,
-        "release_date": "2026-11-18",
-        "overview": "Yasmine et Samuel, son mari avocat, vivent en communauté au Mas des Colombes, une demeure héritée qu’ils ont restaurée ensemble. C’est sur ces terres familiales que Yasmine a créé une petite structure d’accueil particulière, pour des personnes mises en marge de la société. Des personnes qu’on ne peut pas nommer. Des pédophiles. Cette démarche, ainsi que les méthodes d’accompagnement peu conventionnelles de Yasmine, dérangent et suscitent l’incompréhension générale. Alors que l’hostilité grandit à son encontre, Yasmine entend bien développer son lieu d’accueil qui n’a reçu un agrément régional, à titre expérimental, que pour 6 bénéficiaires.",
-        "tagline": "",
-        "runtime": 102,
-        "backdrop": null
-    },
-    {
-        "title": "Les Braves (Coward)",
-        "rating": 7.458,
-        "genre": "Drame / Romance / Guerre",
-        "poster": "https://image.tmdb.org/t/p/w500/qy5ytiCeyR9uW5HsLDOFaOQ8yEr.jpg",
-        "trailer": "https://www.youtube.com/watch?v=J8SRHXrQSb8",
-        "release_date": "2026-11-18",
-        "overview": "Le jeune soldat Pierre veut faire ses preuves sur le front pendant la Première Guerre mondiale. Derrière les lignes, il rencontre Francis, chargé de remonter le moral des troupes.",
-        "tagline": "",
-        "runtime": 125,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/tW0ZxAcvLNZiSvHnBS2lpNOGB2S.jpg"
     }
 ]
